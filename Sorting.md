@@ -1,7 +1,8 @@
 ### Insertion Sort
 >Note that the array index starts from 0   
-Running time:   
-Stable: 
+Running time: Best O(n) already sorted , Worst O(n^2) sorted in reverse order.   
+Space: O(n)   
+Stable: Stable 
 ```
 int arr[] = {/*numbers have to be sorted*/};
 for(int j = 1; j < size; j++){
