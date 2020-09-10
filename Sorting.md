@@ -4,7 +4,7 @@ Running time: Best O(n) already sorted , Worst O(n^2) sorted in reverse order.
 Space: O(n)   
 Stable: Stable 
 ```
-int arr[] = {/*numbers have to be sorted*/};
+int arr[] = {/*the numbers have to be sorted*/};
 for(int j = 1; j < size; j++){
    int key = arr[j];
    int i = j - 1;
