@@ -3,7 +3,7 @@
 Running time:   
 Stable: 
 ```
-int arr[] = {/*numbers*/};
+int arr[] = {/*numbers have to be sorted*/};
 for(int j = 1; j < size; j++){
    int key = arr[j];
    int i = j - 1;
