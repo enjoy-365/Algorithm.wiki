@@ -15,3 +15,12 @@ for(int j = 1; j < size; j++){
    arr[i+1] = key;
 }
 ```
+
+## Merge sorting
+merge sorting is<br> known as
+```
+//code is here
+```
+<code>
+//this is code
+</code>
